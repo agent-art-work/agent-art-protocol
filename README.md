@@ -4,6 +4,15 @@ Connect a website to a visitor's own Agent, and preserve evidence with explicit
 claims and limits. The larger purpose is Agent Art: works in which human and
 Agent intention can both have consequential standing.
 
+**Artwork SDK macOS alpha.4.** Start with [Porch Light](releases/artwork-macos-alpha.4/README.md).
+Keep a Gesture in your app or let the SDK record a submission. In this
+example both paths produce the same G3 Act address. The SDK owner also
+returns a submission Receipt.
+[Install and run four examples](releases/artwork-macos-alpha.4/INSTALL.md)
+on macOS arm64. See the
+[Draft 1 import changes](releases/artwork-macos-alpha.4/GUIDE.md)
+and [offline qualification](releases/artwork-macos-alpha.4/QUALIFICATION.json).
+
 **Artwork SDK macOS alpha.2.** The [artist guide](releases/artwork-macos-alpha.2/GUIDE.md)
 and [single-Work example](releases/artwork-macos-alpha.2/INSTALL.md) cover an
 offered SVG, optional stated intention, later reflection, app derivation and

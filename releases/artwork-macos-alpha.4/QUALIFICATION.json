@@ -1,0 +1,88 @@
+{
+  "schema": "aap.artwork-sdk.integrated-qualification.v1",
+  "date": "2026-12-20",
+  "release": "artwork-macos-alpha.4",
+  "state": "passed-offline-synthetic",
+  "archive": "agent-art-artwork-macos-alpha.4.tar.gz",
+  "archiveSha256": "a8bec010f89150ecfe6eb4ed5a8b1e90b0a978872640a3bb9da3beae62fa6cf4",
+  "lockSha256": "465b5860fa1f43eefa3b0f8b396f2c8a5bef599e592cec6cbfddd26afc350c42",
+  "lockEntries": 10,
+  "verifiedBundleMembers": 17,
+  "checksummedPayloadFiles": 16,
+  "package": {
+    "name": "@agent-art/artwork-sdk",
+    "version": "0.0.0-alpha.4.macos.2",
+    "archiveSha256": "973215b5520570f2283bd96e884c949eb7c6286bd400b2e1f2fae269fe9385ff",
+    "manifestSha256": "9efb4824f32e7c41b0a5e3b1b84df61323965fa359414d42e20cc4e67f3a3a72",
+    "files": 643,
+    "bundledDependencies": 8,
+    "imports": 10
+  },
+  "runtime": {
+    "profile": "macOS arm64",
+    "arch": "arm64",
+    "node": "22.23.4",
+    "sqlite": "3.53.4",
+    "npm": "10.9.9",
+    "python": "3.12"
+  },
+  "installation": {
+    "offlineInstalls": 1,
+    "scriptsEnabled": false,
+    "emptyCache": true,
+    "installedInventoryVerified": true,
+    "lockVerified": true
+  },
+  "exampleFiles": [
+    {
+      "path": "consumer/examples/stated-intention/proof.mjs",
+      "sha256": "5bb031c660e87d21134a36f6084c28e6addeda2bad6a4ff98aa71245e0fffb14"
+    },
+    {
+      "path": "consumer/examples/two-work/proof.mjs",
+      "sha256": "aa182ab945e2cb5cf255f7f3011ab43acd4aa7d42f8ea798c1e048a0f38dc81c"
+    },
+    {
+      "path": "consumer/porch-light/example.mjs",
+      "sha256": "c746733d614b7d79f8e655effbca3dc9e98f827aa076b633edaa192d6f649270"
+    },
+    {
+      "path": "consumer/porch-light/portable.mjs",
+      "sha256": "5f5e42aea59a7144309a14dc98889f8a74a65107cc7b8308b781986ae343b76d"
+    },
+    {
+      "path": "consumer/porch-light/studio.mjs",
+      "sha256": "9414912c4f03e6b84f3ac0d7eddc378c548a5b2e569e0cc4ad773f03ff68f55c"
+    }
+  ],
+  "examplesBeforePrivateChecks": [
+    "porch-light/portable.mjs",
+    "porch-light/example.mjs",
+    "examples/stated-intention/proof.mjs",
+    "examples/two-work/proof.mjs"
+  ],
+  "tests": {
+    "publicExamplesPassed": 4,
+    "suitePassed": 408,
+    "suiteFailed": 0,
+    "suiteSkipped": 0,
+    "accountCasesPassed": 17,
+    "nativeReads": 117,
+    "strictTypescript": "5.9.3",
+    "independentReadbacks": 3
+  },
+  "exportSha256": {
+    "single": "cb4046bdaa244a78a6a0441b63988fda1c15377c919378cc3294aa6c57d471dc",
+    "linked": "3350c1f8067d3785b032b4bf12c54f2ac1382c82efa32d3c388bd0cd60c35ddf",
+    "porch": "a7bd4656f95650e36b28e79b3ab0e480c4dfcdf8fbaeebba61501bf5c0a366d3"
+  },
+  "cleanup": {
+    "temporaryStoresRemoved": true,
+    "consumerRemoved": true
+  },
+  "limits": [
+    "Scripted participation and local storage only.",
+    "A Receipt concerns submission. It does not establish artistic acceptance or Agent origin.",
+    "Existing applications require a separate upgrade review."
+  ]
+}
