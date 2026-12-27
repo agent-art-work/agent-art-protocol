@@ -1,0 +1,26 @@
+{
+  "schema": "aap.artwork-alpha.bundle.v2",
+  "release": "artwork-linux-alpha.5",
+  "archive": "agent-art-artwork-linux-alpha.5.tar.gz",
+  "bytes": 158384,
+  "sha256": "9bde3c9d6d57cdb5527f971d09a5a653504ced44200ad5fc0e99ac138f4a121f",
+  "members": 25,
+  "lockSha256": "711194bd1ba383fe0ec0dd9fe50673a79eccfd862b937cb795e133223d21ec28",
+  "packages": {
+    "core": {
+      "name": "@agent-art/artwork-sdk",
+      "version": "0.0.0-alpha.5.linux.1",
+      "archive": "vendor/artwork-sdk-0.0.0-alpha.5.linux.1.tgz",
+      "private": true,
+      "bytes": 114840,
+      "sha256": "e5685ca516ecff12f0d6ac5438047fe7ee52575a684dfe65534ee52e72c0c4cd",
+      "sha512Integrity": "sha512-yihndakc7mXYky9JyHgKGtPoM3BmL3jm9uU+Xer27cgLVDxyjIwdpMIrIHVP7tytgTvcI7sI36yOc+NNj+ytKg==",
+      "files": 65,
+      "manifestSha256": "4feef4f61909d9d6c3927872d2ed674d11571e3c02cc70636a342cdaacb852a1"
+    }
+  },
+  "identitySha256": "00af0fc0f0e2a6a8d88139c9db3c90ff527e4890e36887cd3cdc3523974a2271",
+  "checksumsSha256": "f29fcc0fe85f6d7b793acf799e6f549166cba0c4262af1479974f88f9c698b71",
+  "platform": "linux",
+  "cpu": "arm64"
+}
