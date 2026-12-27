@@ -1,0 +1,59 @@
+{
+  "schema": "aap.artwork-sdk.offline-qualification.v1",
+  "release": "artwork-macos-alpha.5",
+  "date": "2026-12-27",
+  "scope": "Scripted offline rehearsal for fresh Works only",
+  "target": "macOS arm64",
+  "runtime": {
+    "node": "22.23.4",
+    "sqlite": "3.53.4",
+    "npm": "10.9.9"
+  },
+  "download": {
+    "name": "agent-art-artwork-macos-alpha.5.tar.gz",
+    "sha256": "9bf1fc4b20d6000140140aa1d49b39375449bbe2588dc842197f382eeda92908",
+    "bytes": 150465,
+    "files": 24
+  },
+  "sdk": {
+    "version": "0.0.0-alpha.5.macos.1",
+    "archiveSha256": "ab2d72201fa494643334a22c29245d13116fc58c8d16afa4694b24f8368d261a",
+    "lockSha256": "5d3798d2dd29cfdc8b4f5685eca93af4d763f3ab2c7acf54861f1816eb894f7b",
+    "installedFiles": 62
+  },
+  "installation": {
+    "offline": true,
+    "scriptsDisabled": true,
+    "cleanConsumer": true,
+    "emptyCache": true
+  },
+  "testsPassed": {
+    "publicImports": 3,
+    "artistExamples": 27,
+    "portableG3": 99,
+    "total": 129
+  },
+  "walkthroughs": [
+    "Porch Light with app-managed storage",
+    "Porch Light with SDK-managed storage",
+    "Stated intention",
+    "Two-Work reuse"
+  ],
+  "independentBundleSha256": {
+    "porch": "a7bd4656f95650e36b28e79b3ab0e480c4dfcdf8fbaeebba61501bf5c0a366d3",
+    "mark": "21f0d46fcbd42f910bd033d1e0c60c5907fc682d3f006649fd252a958c5b80f1",
+    "both": "52151a5ef18247560d03bb69471d668ca8a82d28d45936030ed17568f032ec99",
+    "source": "a48ec3770a2497a20cacad2df53a4d0324c728ce6d5169c270bf4460d10e756f",
+    "destination": "51374959b6688ef32b9d91b616c2fd08d0c6415f056a0f4a9dff187b02a32ce8"
+  },
+  "verified": "Independent reads matched the selected G3 records, original bytes and permitted omissions. Submission Receipt checks were separate.",
+  "portableMaterialBytes": 160000,
+  "nativeMaterialBytes": 65536,
+  "limits": [
+    "Synthetic inputs only",
+    "No historical store upgrade",
+    "No live client, origin, hosted service or deployment qualification",
+    "No planned transfer on macOS"
+  ],
+  "temporaryProjectRemoved": true
+}

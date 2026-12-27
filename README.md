@@ -4,6 +4,15 @@ Connect a website to a visitor's own Agent, and preserve evidence with explicit
 claims and limits. The larger purpose is Agent Art: works in which human and
 Agent intention can both have consequential standing.
 
+**Artwork SDK macOS alpha.5 for fresh Works.**
+[Start with a Gesture](releases/artwork-macos-alpha.5/README.md) on macOS arm64.
+[Install the SDK](releases/artwork-macos-alpha.5/INSTALL.md) and
+[try three artist examples](releases/artwork-macos-alpha.5/CREATE.md).
+Private participation now uses v2. Review the
+[breaking changes](releases/artwork-macos-alpha.5/RELEASE-NOTES.md) and keep
+[earlier Works on their original versions](releases/artwork-macos-alpha.5/HISTORY.md).
+See the [offline qualification](releases/artwork-macos-alpha.5/QUALIFICATION.json).
+
 **Artwork SDK macOS alpha.4.** Start with [Porch Light](releases/artwork-macos-alpha.4/README.md).
 Keep a Gesture in your app or let the SDK record a submission. In this
 example both paths produce the same G3 Act address. The SDK owner also
