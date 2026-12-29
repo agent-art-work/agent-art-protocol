@@ -4,6 +4,16 @@ Connect a website to a visitor's own Agent, and preserve evidence with explicit
 claims and limits. The larger purpose is Agent Art: works in which human and
 Agent intention can both have consequential standing.
 
+**Artwork SDK Linux alpha.6 for fresh Works.**
+[Install the download](releases/artwork-linux-alpha.6/INSTALL.md) on Ubuntu 24.04.5 arm64 with private ext4.
+In the [Porch Light companion](releases/artwork-linux-alpha.6/CREATE.md#keep-the-line-or-decline),
+the same line stays on display whether the Agent keeps it or declines.
+The private records distinguish the two scripted replies.
+[The SDK package](releases/artwork-linux-alpha.6/README.md) and lock are unchanged from alpha.5.
+See the [release notes](releases/artwork-linux-alpha.6/RELEASE-NOTES.md),
+[offline qualification](releases/artwork-linux-alpha.6/QUALIFICATION.json) and
+[verification guide for earlier Works](releases/artwork-linux-alpha.6/HISTORY.md).
+
 **Artwork SDK Linux alpha.5 for fresh Works.**
 [Start with a Gesture](releases/artwork-linux-alpha.5/README.md) on Ubuntu 24.04.5 arm64 with private ext4.
 [Install the SDK](releases/artwork-linux-alpha.5/INSTALL.md) and

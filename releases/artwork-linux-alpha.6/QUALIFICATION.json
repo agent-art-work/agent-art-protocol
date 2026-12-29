@@ -1,0 +1,77 @@
+{
+  "schema": "aap.artwork-sdk.offline-qualification.v1",
+  "release": "artwork-linux-alpha.6",
+  "date": "2026-12-29",
+  "scope": "Scripted offline rehearsal for fresh Works only",
+  "target": "Ubuntu 24.04.5 arm64 with private ext4",
+  "runtime": {
+    "node": "22.23.4",
+    "sqlite": "3.53.4",
+    "npm": "10.9.9"
+  },
+  "download": {
+    "name": "agent-art-artwork-linux-alpha.6.tar.gz",
+    "sha256": "e2825420f6f0163e98d2a30a9c866811c4cefab705d6d52f8e79c445ddeb1f6e",
+    "bytes": 162509,
+    "files": 27
+  },
+  "sdk": {
+    "version": "0.0.0-alpha.5.linux.1",
+    "archiveSha256": "e5685ca516ecff12f0d6ac5438047fe7ee52575a684dfe65534ee52e72c0c4cd",
+    "lockSha256": "711194bd1ba383fe0ec0dd9fe50673a79eccfd862b937cb795e133223d21ec28",
+    "installedFiles": 65
+  },
+  "installation": {
+    "offline": true,
+    "scriptsDisabled": true,
+    "cleanConsumer": true,
+    "emptyCache": true
+  },
+  "testsPassed": {
+    "publicImports": 3,
+    "artistExamples": 36,
+    "portableG3": 99,
+    "total": 138
+  },
+  "walkthroughs": [
+    "Porch Light with app-managed storage",
+    "Porch Light with SDK-managed storage",
+    "Stated intention",
+    "Two-Work reuse",
+    "Keep or decline with the original line",
+    "Keep or decline with a revised line"
+  ],
+  "independentBundleSha256": {
+    "porch": "a7bd4656f95650e36b28e79b3ab0e480c4dfcdf8fbaeebba61501bf5c0a366d3",
+    "mark": "21f0d46fcbd42f910bd033d1e0c60c5907fc682d3f006649fd252a958c5b80f1",
+    "both": "52151a5ef18247560d03bb69471d668ca8a82d28d45936030ed17568f032ec99",
+    "source": "a48ec3770a2497a20cacad2df53a4d0324c728ce6d5169c270bf4460d10e756f",
+    "destination": "51374959b6688ef32b9d91b616c2fd08d0c6415f056a0f4a9dff187b02a32ce8",
+    "keep": "24eeeea3afe4251d71e17e2eb2382a536f6e9367c0986be06bb50902e1186201",
+    "decline": "ea5b809a136ac0078ed286d930c1aa1e07084d2a57494a5b739c7d7000820efe",
+    "single": "8cf42b63dbd3fa0ae204e7a71226bc51ea9b684186e9accfb2d13c6763fdbf2e",
+    "linked": "f4342a6faa7478bd193c3d374c0e9973a14b6fcf3b630b17635001f369f5e77c"
+  },
+  "verified": "Seven artist exports matched the macOS selections, including affirmative keep and explicit refusal. No answer created no Act. The independent reader also verified two transfer exports after remount. Submission Receipt checks were separate.",
+  "portableMaterialBytes": 160000,
+  "nativeMaterialBytes": 65536,
+  "limits": [
+    "Synthetic inputs only",
+    "No historical store upgrade",
+    "No live client, origin, hosted service or deployment qualification",
+    "Planned transfer on the same volume after clean shutdown only"
+  ],
+  "plannedTransfer": {
+    "boots": 2,
+    "offlineInstalls": 1,
+    "firstBootChecksPassed": 21,
+    "secondBootChecksPassed": 15,
+    "sameExt4Volume": true,
+    "databaseBindingsMatched": 5,
+    "retiredSourcesDenied": 2,
+    "unconfirmedDestinationDenied": true,
+    "exactRetryAfterReopen": true,
+    "cleanupChecksPassed": 5
+  },
+  "earlierAttempts": "The first case missed the second shutdown deadline. The next two cases timed out during the first boot. The fourth case passed with additional progress diagnostics and the same download, SDK and lock. The earlier causes remain unknown."
+}
