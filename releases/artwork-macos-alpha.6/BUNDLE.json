@@ -1,0 +1,26 @@
+{
+  "schema": "aap.artwork-alpha.bundle.v2",
+  "release": "artwork-macos-alpha.6",
+  "archive": "agent-art-artwork-macos-alpha.6.tar.gz",
+  "bytes": 154729,
+  "sha256": "49cb816d59d7192696c90fb8f82db34089c732c06a8063f8a000cd947a8312ea",
+  "members": 26,
+  "lockSha256": "5d3798d2dd29cfdc8b4f5685eca93af4d763f3ab2c7acf54861f1816eb894f7b",
+  "packages": {
+    "core": {
+      "name": "@agent-art/artwork-sdk",
+      "version": "0.0.0-alpha.5.macos.1",
+      "archive": "vendor/artwork-sdk-0.0.0-alpha.5.macos.1.tgz",
+      "private": true,
+      "bytes": 110465,
+      "sha256": "ab2d72201fa494643334a22c29245d13116fc58c8d16afa4694b24f8368d261a",
+      "sha512Integrity": "sha512-eYvxYrI+khZUjg4KuknBo3KgxFDOlp9w22jobraMNE0V+vMmb7gnattoajrCVo0NJv3ypFOESk7WmdIPbiKXpA==",
+      "files": 62,
+      "manifestSha256": "62c6929db95822e42675d8f1a196242434e8a2229c9bc288783c3fc823ea00aa"
+    }
+  },
+  "identitySha256": "2355cd0629904a1b156ca5ae1ade5a95626b15cc02846c0085abf2fbe42f6b13",
+  "checksumsSha256": "f02c8cb09bda7d4dfe8908f21c1c45ff5f5f339a2061b6143f6bcf3ab6d88a57",
+  "platform": "darwin",
+  "cpu": "arm64"
+}
